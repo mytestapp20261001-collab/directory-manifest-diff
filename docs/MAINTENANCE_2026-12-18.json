@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "repository_id": 1412916651,
+  "base_commit": "7fcde50f66b4e2fb6d6517ba6bb933ff7bb7375c",
+  "path": "README.md",
+  "original_sha256": "62df1c37cf19aab571e3081f68addda85362647a3bd770f7b6c4ad6016e27584",
+  "current_sha256": "67f8cf956297242e5a72d6aff3d045334b53e2362de3333242b3decb405e1ae9",
+  "reason": "Remove the unrelated cross-system filename portability claim. Preserve the POSIX runtime boundary."
+}
